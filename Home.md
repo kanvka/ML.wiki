@@ -47,3 +47,28 @@ What can I do at home:
 4.	Conspectus: write theory (Deep Learning, SQL, python (include library’s), Hadoop( spark, hive, etc.)) and translate it to English
 5. Make cheat-sheets
 
+
+
+Models ML:
+1) Regression:
+1.1	Simple Linear Regression 
+1.2	Multiple Linear Regression 
+1.3	1.3 Polynomial Regression 
+1.4	SVR 
+1.5	Decision Tree Regression
+1.6	Random Forest Regression 
+1.7 Evaluating Regression Models Performance 
+2) Classification:
+2.1	Logistic Regression 
+2.2	K-Nearest Neighbors (K-NN)
+2.3	Support Vector Machine (SVM) 
+2.4	Kernel SVM 
+2.5	Naive Bayes
+2.6	Decision Tree Classification
+2.7	Random Forest Classification
+2.8	Evaluating Classification Models Performance
+3) Clustering:
+3.1	K-Means Clustering
+3.2	Hierarchical Clustering
+
+

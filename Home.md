@@ -45,5 +45,5 @@ What can I do at home:
 2.	Watch courses
 3.	Conspectus: write  example code (python, R, Scala(possible))
 4.	Conspectus: write theory (Deep Learning, SQL, python (include library’s), Hadoop( spark, hive, etc.)) and translate it to English
-5.      Make cheat-sheets
+5. Make cheat-sheets
 

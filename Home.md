@@ -1,5 +1,9 @@
 Plan
+
+
 Global:
+
+
 1.	Introduce yourself
 2.	Everything about CV
 3.	Data science and Machine learning talking stuff ( definition, main rules, concepts, your thoughts)
@@ -13,6 +17,8 @@ Global:
 
 
 Courses:
+
+
 1.	Complete Python Bootcamp – 24h
 2.	Machine Learning A-Z – 41h
 3.	Deep Learning A-Z – 22,5h
@@ -24,6 +30,8 @@ Courses:
 9.	Linux in 5 days – 5,5 h
 
 What can I do at work:
+
+
 1.	Planning
 2.	Learn projects 1) Churn, 2) Web, 3) Taxi in R
 3.	Conspectus: write theory (math and ML) and translate it to English
@@ -31,7 +39,10 @@ What can I do at work:
 5.	Work at your CV and “explain yourself” in English
 
 What can I do at home:
+
+
 1.	All from «What can I do at work»
 2.	Watch courses
 3.	Conspectus: write  example code (python, R, Scala(possible))
 4.	Conspectus: write theory (Deep Learning, SQL, python (include library’s), Hadoop( spark, hive, etc.)) and translate it to English
+

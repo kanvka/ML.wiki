@@ -71,4 +71,35 @@ Models ML:
 3.1	K-Means Clustering
 3.2	Hierarchical Clustering
 
+1.	Общие слова
+2.	Обучение на размеченных данных или обучение с учителем:
+2.1	Постановка задачи
+2.2	Задача бинарной классификации
+2.3	Задача многоклассовой классификации
+2.4	Задача регрессии
+2.5	Задача ранжирования
+3.	Обучение без учителя
+3.1	Постановка задачи
+3.2	Задача кластеризации
+3.3	Задача визуализации
+3.4	Поиск аномалий
+4.	Задача линейной регрессии:
+4.1	Постановка задачи
+4.2	Функционал ошибки
+4.3	Аналитическое решение
+4.4	Численное решение ( Градиентный спуск)
+
+So, for today we will talk about methods of machine learning. In the first part there are will be a quick review of basic concepts and methods of machine learning. In the second part will be the explanation of simple linear regression one of the basic methods of machine learning.
+So… the amount of information growing up every year and we need and want to use this information and make some conclusions. Globally there are two types of tasks. The first one is supervise learning. For example we want to predict a price of dollar depends on the oil and gold.  And we have historical dataset of USD, price of oil and gold. We want to find the law of dependence of these objects in the form of an equation USD=a*oil+b*gold+c.  So in this case we have information about price of oil and gold in past and this is our features. Let’s define matrix X consists of time series of price of oil and gold and name it matrix of features. Is it clear? And also we have information about USD and this is the answers. Let’s define vector y consists of time series of USD and name it vector of answers. Let define vector consists of a,b,c as w and name it vector of weights. In this case if we add one more column consists of ones in matrix X we can rewrite our equation as y=X*w. Do you remember how to multiply matrix on matrix or on vector. These kinds of machine learning where we have both features and answers are called supervise learning.  
+ For now a quick review of examples of supervise learning:
+1.	The first one is Binary classification problem. For example churn problem. We want to predict the churn of customers. There are just two situations: customer will leave or stay. In case of binary classification problem vector of answers consists of two values. Usually it’s one and minus one or one and zero.
+2.	The second one is multiclass classification problem.  In this case we have more than two classes. For example we want to predict a type of a car and there are fore types of cars. Vector of answer will consists of zero, one, two, and three. Is it clear?
+3.	The third one is regression. In this case vector of answers will consists of real numbers. This situation was considered when we solved problem of prediction of dollar.
+Then, for now a unsupervised learning:
+
+
+
+
+
+
 

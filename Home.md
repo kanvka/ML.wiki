@@ -95,7 +95,18 @@ So… the amount of information growing up every year and we need and want to us
 1.	The first one is Binary classification problem. For example churn problem. We want to predict the churn of customers. There are just two situations: customer will leave or stay. In case of binary classification problem vector of answers consists of two values. Usually it’s one and minus one or one and zero.
 2.	The second one is multiclass classification problem.  In this case we have more than two classes. For example we want to predict a type of a car and there are fore types of cars. Vector of answer will consists of zero, one, two, and three. Is it clear?
 3.	The third one is regression. In this case vector of answers will consists of real numbers. This situation was considered when we solved problem of prediction of dollar.
+
+
+
 Then, for now a unsupervised learning:
+
+В задаче кластеризации обучающая выборка x1; :::; xl состоит только из объектов, но не содержит ответы на них, а также одновременно является и тестовой выборкой. Требуется расставить метки y1; :::; yl таким образом, чтобы похожие друг на друга объекты имели одинаковую метку, то есть разбить все объекты на некоторое количество групп. Бывает основная кластеризация, когда она не используется для решения другой задачи. А бывает вспомогательная кластеризация, когда разбиение на клстеры явлется промежуточным этапом в решении задачи. Например, в задаче, которую я сейчас решаю нужно спрогнозировать загруженность в разных районах нью-йорка в ближайшие часы. Есть 2500 района Нью йорка, можно сначала объединить соответствующие районы в кластеры и для разных кластеров по отдельности решать задачу. У меня получилось три кластера и я фактически решаю три задачи.
+
+So, for now linear regression model. As we discussed we have matrix of features X, vector of answers y, vector of weights w and equation y=X*w. This equation is ideal situation and in fact we have an error and real equation is y=X*w+eps. Lets define y_hat=X*w without eps and let’s define function of error Q(x)=(y-y_hat)^2.
+We want to minimize this function case if we have parameters of weight with witch our function in minimum so we have the best model. So we want to find minimum and there are two ways to solve this problem – analytic and numerical decisions. 
+
+The first one is analytic decision: As you remember from the last lesson if we want to fine a minimum of the function we should calculate derivative of this function and solve the equation derivative of function equal zero. So after several mathematics operations we can find  (w=) as decision of this equation. But, as you can see in this case we have matrix in power of minus one. To perform this operation we should use a large computing power of processor and wait a long time while all  calculations will be complete. Because of this there are another way to solve our problem.
+
 
 
 
